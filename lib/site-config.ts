@@ -9,12 +9,16 @@ function normalizeSiteUrl(value: string | undefined) {
 }
 
 export const siteConfig = {
-  name: "Evens",
-  shortName: "Evens",
+  name: "EVENS",
+  shortName: "EVENS",
+  title: "EVENS — Event Registration & Check-in Built for Addis Ababa",
   description:
-    "A Next.js landing page project with a production-safe metadata baseline.",
+    "Stop managing your events with Google Forms and Excel. EVENS is a registration, check-in, and attendee reporting tool built specifically for Ethiopian event organizers. Share your experience and help shape the product.",
   siteUrl: normalizeSiteUrl(process.env.NEXT_PUBLIC_SITE_URL),
   locale: "en_US",
+  ctaUrl: "https://forms.gle/rejhmmaTaFdfFeYJ8",
+  contactEmail: "mussiea2020@gmail.com",
+  telegramHandle: "@mussieA",
 };
 
 export function absoluteUrl(path = "/") {
