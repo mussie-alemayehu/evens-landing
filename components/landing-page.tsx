@@ -4,7 +4,6 @@ import { motion, useReducedMotion } from "framer-motion";
 
 import { siteConfig } from "@/lib/site-config";
 import { landingPageContent } from "@/lib/landing-page-content";
-import { ThemeSwitcher } from "@/components/theme-switcher";
 
 function Reveal({
   children,
@@ -132,7 +131,6 @@ export function LandingPage() {
             >
               {landingPageContent.logo}
             </a>
-            <ThemeSwitcher />
           </div>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
             <nav
