@@ -11,9 +11,9 @@ function normalizeSiteUrl(value: string | undefined) {
 export const siteConfig = {
   name: "EVENS",
   shortName: "EVENS",
-  title: "EVENS — Event Registration & Check-in Built for Addis Ababa",
+  title: "EVENS | Event Registration & Check-in Built for Addis Ababa",
   description:
-    "Stop managing your events with Google Forms and Excel. EVENS is a registration, check-in, and attendee reporting tool built specifically for Ethiopian event organizers. Share your experience and help shape the product.",
+    "Stop running events through Google Forms and Excel. EVENS gives Ethiopian organizers registration, check-in, and attendance reporting in one tool. Share your experience and help shape the product.",
   siteUrl: normalizeSiteUrl(process.env.NEXT_PUBLIC_SITE_URL),
   locale: "en_US",
   ctaUrl: "https://forms.gle/rejhmmaTaFdfFeYJ8",

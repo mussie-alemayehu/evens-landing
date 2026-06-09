@@ -9,19 +9,19 @@ export const landingPageContent = {
     headline:
       "Managing 200 attendees with a spreadsheet and a clipboard is not a system.",
     subheadline:
-      "EVENS is an event registration and check-in tool being built for training companies, conference organizers, NGOs, and corporate teams in Addis Ababa — with QR check-in, real-time attendance data, and reports that don't require four hours of Excel work after the event.",
+      "We're building EVENS for training companies, conference organizers, NGOs, and corporate teams in Addis Ababa. It handles QR check-in, live attendance data, and reports that do not leave you in Excel for four hours after the event.",
     primaryCta: "→ Share Your Experience",
     secondaryLine: "Takes 3 minutes. Helps us build the right thing.",
   },
   problem: {
     label: "The Current Reality",
     headline:
-      "Event organizers in Addis are running professional events on tools that were never built for this.",
+      "Event organizers in Addis are running professional events on tools that were never built for the job.",
     paragraphs: [
-      "You create a Google Form for registration. Attendees fill it out. You export the responses to Excel the morning of the event. You format it, sort it, print it — or you share it to a WhatsApp group for your volunteers and hope they all have the same version.",
-      "At the door, someone scrolls through the spreadsheet looking for each name while a line forms behind them. Walk-ins arrive and you add them to a notebook. Two volunteers have different lists. Someone registered but their name isn't on the sheet and they're certain they filled the form. The session starts late.",
-      "After the event, you sit down to reconcile everything — the printed list, the walk-in notebook, the late registrations that came in after you exported. You try to figure out who actually showed up versus who registered. You build the attendance report from scratch. If you issue participation certificates, you do a mail merge that takes most of the next morning.",
-      "This is how nearly every event in Addis gets managed today — and it is a waste of your time and a poor first impression for your attendees.",
+      "You start with a Google Form. Attendees fill it out. On the morning of the event, you export the responses to Excel, clean the sheet, sort the names, print it, or send it to your volunteers on WhatsApp and hope they all open the same version.",
+      "At the door, someone scrolls through the spreadsheet name by name while a line builds behind them. Walk-ins show up and you add them to a notebook. Two volunteers work from two different lists. Someone says they registered, but their name is missing. The session starts late.",
+      "After the event, you reconcile the printed list, the walk-in notebook, and the late registrations that came in after you exported the file. You figure out who registered, who showed up, and who slipped through the gaps. Then you build the attendance report by hand. If you issue certificates, you spend the next morning running a mail merge.",
+      "Organizers across Addis still run events this way. It wastes staff time and gives attendees a bad first impression.",
     ],
   },
   painPoints: {
@@ -30,23 +30,23 @@ export const landingPageContent = {
     items: [
       {
         title: "The check-in line that shouldn't exist",
-        body: "Scanning through a sorted Excel sheet for each attendee's name takes 30–60 seconds per person when there's pressure. At 200 people, that is a queue that runs out the door before the first session starts. The technology to check someone in with a QR code scan in under two seconds exists — it just hasn't been built for this market.",
+        body: "Under pressure, a volunteer can spend 30 to 60 seconds searching a sorted Excel sheet for one name. At 200 people, the line reaches the door before the first session starts. A QR scan can check someone in in under two seconds. Organizers here still do not have that tool.",
       },
       {
         title: "Multiple lists that don't match",
-        body: "When your check-in volunteers each have a different version of the attendee list — one printed yesterday, one exported this morning, one in a WhatsApp message — you spend the event resolving discrepancies instead of managing it. Walk-ins make this worse. You end up with three separate records of who attended, none of them complete.",
+        body: "When each volunteer works from a different attendee list, one printed yesterday, one exported this morning, one shared in a WhatsApp message, you spend the event fixing list problems instead of running the room. Walk-ins make it worse. By the end, you have three attendance records and none of them is complete.",
       },
       {
         title: "No visibility while the event is running",
-        body: "Right now, while your event is happening, you have no idea how many people have actually arrived, what percentage of registrants showed up, or whether you're approaching room capacity. You find out when someone tells you the room is full — or when you count chairs after the fact.",
+        body: "While the event is running, you cannot see how many people have arrived, what share of registrants showed up, or whether the room is close to full. You find out when someone says there are no seats left, or when you count chairs after the event.",
       },
       {
         title: "Hours of post-event data work",
-        body: "The event ends and the work begins. Reconciling the attendance list, removing duplicates, adding walk-ins, formatting for reporting, generating certificates for training participants — this is three to five hours of administrative work that happens after every single event. For organizations that run events weekly, this is a permanent drain on staff time.",
+        body: "When the event ends, the admin work starts. You reconcile the attendance list, remove duplicates, add walk-ins, format the report, and prepare certificates for training participants. That work takes three to five hours after each event. If your team runs events every week, the hours stack up fast.",
       },
       {
         title: "Collecting payment is still manual",
-        body: "For paid events, organizers are currently asking attendees to transfer to a bank account and send a screenshot as proof. Someone has to verify each screenshot manually, confirm the amount, and add the person to the list. There is no automated confirmation, no instant ticket delivery, and no protection against fabricated screenshots.",
+        body: "For paid events, organizers ask attendees to transfer money to a bank account and send a screenshot. Someone then checks each screenshot, confirms the amount, and adds the person to the list. Attendees get no instant confirmation, no immediate ticket, and no protection against fake proof of payment.",
       },
     ],
   },
@@ -54,27 +54,27 @@ export const landingPageContent = {
     label: "The Solution",
     headline:
       "A registration and check-in tool that works the way events in Addis actually work.",
-    body: "EVENS is designed specifically for this market — not adapted from a Western product with USD pricing and email-first assumptions. That means phone number as the primary identifier, QR tickets delivered by SMS and WhatsApp, offline-capable check-in that doesn't fail when the venue WiFi does, payment via Telebirr and CBE Birr, and Amharic language support throughout.",
+    body: "We're building EVENS around local constraints. Organizers here use phone numbers as the main identifier, send tickets over SMS and WhatsApp, lose venue WiFi at the worst time, collect payment through Telebirr and CBE Birr, and need Amharic support across the product.",
     features: [
       {
         title: "QR Code Check-in That Works Offline",
-        body: "Attendees receive their QR code by SMS or WhatsApp after registering. At the door, your volunteer scans it from their phone. The check-in app pre-downloads the full attendee list before the event, so it works without an internet connection — because venue connectivity in Addis is not something you can depend on. Everything syncs to the backend when connectivity returns.",
+        body: "After someone registers, they receive a QR code by SMS or WhatsApp. At the door, a volunteer scans it from a phone. Before the event starts, the app downloads the full attendee list, so check-in keeps working when the venue internet drops. Once the connection comes back, the app syncs the records.",
       },
       {
         title: "One Registration Page, Not a Google Form",
-        body: "Attendees register through a dedicated page built for your event. The link goes out via SMS or WhatsApp. The data goes directly into your attendee list — no export, no reformatting, no copy-pasting into Excel. Walk-ins are added at the door in under ten seconds and appear in the same list.",
+        body: "Each event gets its own registration page. You send the link by SMS or WhatsApp. Registrations go straight into the attendee list, so nobody exports, reformats, or copies rows into Excel. Staff can add walk-ins at the door in under ten seconds, and they appear in the same list.",
       },
       {
         title: "Real-Time Attendance Dashboard",
-        body: "During the event, you can see — from your phone — how many people have registered, how many have checked in, and how many are still expected. No more guessing whether the room will fill or whether to start early. After the event, the same data becomes your attendance report.",
+        body: "While the event is running, you can check your phone and see how many people registered, how many checked in, and how many you still expect. You can decide when to start, whether the room is filling up, and what changed at the door. After the event, the same record becomes your attendance report.",
       },
       {
         title: "Attendee Reports Without the Manual Work",
-        body: "After your event, your complete attendance record — who registered, who showed up, when they arrived, how they paid — is ready for export. For training events, participation certificates can be generated from that list automatically. The three hours you currently spend on post-event administration becomes a single download.",
+        body: "After the event, you can export one attendance record with registrations, arrivals, and payment status. Training teams can use the same list to generate participation certificates. Work that used to take three hours turns into one download.",
       },
       {
         title: "Local Payment Collection",
-        body: "For paid events, attendees pay through Telebirr or CBE Birr. Confirmation happens automatically. The QR ticket is issued the moment payment clears — no manual screenshot verification, no missed payments, no fabricated confirmations.",
+        body: "For paid events, attendees pay through Telebirr or CBE Birr. The system confirms the payment and issues the QR ticket when the payment clears. Your team no longer checks screenshots by hand or chases fake confirmations.",
       },
     ],
   },
@@ -106,12 +106,12 @@ export const landingPageContent = {
   },
   ctaSection: {
     headline: "Help us build the event tool Addis needs.",
-    body: "If you run training sessions, conferences, workshops, or community programs and you are tired of managing attendance with spreadsheets — we want to hear from you. EVENS is coming, and we are talking to organizers first to make sure we build what actually matters.",
+    body: "If you run training sessions, conferences, workshops, or community programs and you are tired of tracking attendance in spreadsheets, we want to hear how you handle it now. EVENS is in development, and we're talking to organizers first so we build the parts that matter.",
     button: "→ Share Your Experience",
     reassurance: "No sales pitch. No spam. Takes 3 minutes.",
   },
   footer: {
-    tagline: "EVENS — Event registration and check-in built for Addis Ababa.",
+    tagline: "EVENS. Event registration and check-in built for Addis Ababa.",
     status: "Currently in development. Launching in Ethiopia.",
     formLink: "Participate in our research →",
   },
