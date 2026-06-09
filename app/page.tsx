@@ -6,6 +6,9 @@ import { absoluteUrl, siteConfig } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: siteConfig.title,
   description: siteConfig.description,
+  verification: {
+    google: "ffoMbVpcFyACusoCv_NSSeAeRcZBgvhVb0EzUAd6LU8",
+  },
   alternates: {
     canonical: "/",
   },

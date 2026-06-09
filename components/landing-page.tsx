@@ -1,5 +1,6 @@
 "use client";
 
+import type { MouseEvent } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import Image from "next/image";
 
@@ -66,16 +67,30 @@ function MotionAnchor({
   children,
   className,
   href,
+  newTab = false,
 }: {
   children: React.ReactNode;
   className: string;
   href: string;
+  newTab?: boolean;
 }) {
   const reducedMotion = useReducedMotion();
+
+  function handleClick(event: MouseEvent<HTMLAnchorElement>) {
+    if (!newTab) {
+      return;
+    }
+
+    event.preventDefault();
+    window.open(href, "_blank", "noopener,noreferrer");
+  }
 
   return (
     <motion.a
       href={href}
+      target={newTab ? "_blank" : undefined}
+      rel={newTab ? "noopener noreferrer" : undefined}
+      onClick={handleClick}
       className={className}
       whileHover={reducedMotion ? undefined : { y: -2 }}
       whileTap={reducedMotion ? undefined : { scale: 0.985 }}
@@ -124,7 +139,10 @@ function HeroMedia() {
   return (
     <div className="relative min-h-[25rem] overflow-hidden rounded-[2.25rem] border border-border bg-surface px-5 py-6 sm:px-8 sm:py-8">
       <div className="absolute left-0 right-0 top-0 h-4 bg-accent" />
-      <div className="poster-grid absolute inset-0 opacity-55" aria-hidden="true" />
+      <div
+        className="poster-grid absolute inset-0 opacity-55"
+        aria-hidden="true"
+      />
       <FramedImage
         src={landingImages.heroPrimary.src}
         alt={landingImages.heroPrimary.alt}
@@ -229,6 +247,14 @@ export function LandingPage() {
                 <a
                   key={link.label}
                   href={link.href}
+                  target={
+                    link.href === siteConfig.ctaUrl ? "_blank" : undefined
+                  }
+                  rel={
+                    link.href === siteConfig.ctaUrl
+                      ? "noopener noreferrer"
+                      : undefined
+                  }
                   className="text-sm font-semibold tracking-[0.08em] text-foreground/72 transition-colors hover:text-foreground"
                 >
                   {link.label}
@@ -254,7 +280,11 @@ export function LandingPage() {
               </p>
             </div>
             <div className="flex flex-col gap-4 sm:max-w-max">
-              <MotionAnchor href={siteConfig.ctaUrl} className="cta-primary">
+              <MotionAnchor
+                href={siteConfig.ctaUrl}
+                className="cta-primary"
+                newTab
+              >
                 {hero.primaryCta}
               </MotionAnchor>
               <p className="text-sm font-medium tracking-[0.08em] text-foreground/56">
@@ -413,7 +443,11 @@ export function LandingPage() {
                 </p>
               </div>
               <div className="mt-8 flex flex-col justify-end gap-4 lg:mt-0">
-                <MotionAnchor href={siteConfig.ctaUrl} className="cta-dark">
+                <MotionAnchor
+                  href={siteConfig.ctaUrl}
+                  className="cta-dark"
+                  newTab
+                >
                   {ctaSection.button}
                 </MotionAnchor>
                 <p className="text-sm font-semibold tracking-[0.08em] text-[#111111]/68">
@@ -447,6 +481,8 @@ export function LandingPage() {
             </a>
             <a
               href={siteConfig.ctaUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex text-[0.98rem] leading-7 text-foreground underline decoration-border underline-offset-4 transition-colors hover:text-accent"
             >
               {footer.formLink}
