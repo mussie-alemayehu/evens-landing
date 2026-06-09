@@ -1,9 +1,38 @@
 "use client";
 
 import { motion, useReducedMotion } from "framer-motion";
+import Image from "next/image";
 
 import { siteConfig } from "@/lib/site-config";
 import { landingPageContent } from "@/lib/landing-page-content";
+
+const landingImages = {
+  heroPrimary: {
+    src: "/images/Busy Registration Desk With Line.png",
+    alt: "A busy event registration desk in Addis Ababa with attendees waiting in line.",
+    sizes: "(min-width: 1024px) 34vw, 90vw",
+  },
+  heroSecondary: {
+    src: "/images/QR Check-in At Event Entrance.png",
+    alt: "An event volunteer checking in an attendee with a phone at an event entrance.",
+    sizes: "(min-width: 1024px) 20vw, 70vw",
+  },
+  problemTop: {
+    src: "/images/Manual Event Administration Table.png",
+    alt: "A registration table covered with printed lists, notes, and a laptop spreadsheet.",
+    sizes: "(min-width: 1024px) 22vw, 85vw",
+  },
+  problemBottom: {
+    src: "/images/Workshop Room Filling Up.png",
+    alt: "A workshop room in Addis Ababa with attendees seated while more people arrive.",
+    sizes: "(min-width: 1024px) 16vw, 62vw",
+  },
+  problemSide: {
+    src: "/images/Event Ticket Or Confirmation On Phone.png",
+    alt: "A close-up of a smartphone showing an event ticket or confirmation in a live venue.",
+    sizes: "(min-width: 1024px) 8vw, 30vw",
+  },
+} as const;
 
 function Reveal({
   children,
@@ -57,18 +86,59 @@ function MotionAnchor({
   );
 }
 
+function FramedImage({
+  src,
+  alt,
+  sizes,
+  className,
+  priority = false,
+  objectPosition = "center",
+}: {
+  src: string;
+  alt: string;
+  sizes: string;
+  className: string;
+  priority?: boolean;
+  objectPosition?: string;
+}) {
+  return (
+    <div className={className}>
+      <Image
+        src={src}
+        alt={alt}
+        fill
+        priority={priority}
+        sizes={sizes}
+        className="object-cover"
+        style={{ objectPosition }}
+      />
+      <div
+        className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/16 via-transparent to-transparent"
+        aria-hidden="true"
+      />
+    </div>
+  );
+}
+
 function HeroMedia() {
   return (
     <div className="relative min-h-[25rem] overflow-hidden rounded-[2.25rem] border border-border bg-surface px-5 py-6 sm:px-8 sm:py-8">
       <div className="absolute left-0 right-0 top-0 h-4 bg-accent" />
       <div className="poster-grid absolute inset-0 opacity-55" aria-hidden="true" />
-      <div
-        className="absolute inset-x-6 top-8 h-[46%] rounded-[1.75rem] border border-border bg-background/70"
-        aria-hidden="true"
+      <FramedImage
+        src={landingImages.heroPrimary.src}
+        alt={landingImages.heroPrimary.alt}
+        sizes={landingImages.heroPrimary.sizes}
+        priority
+        objectPosition="center 38%"
+        className="absolute inset-x-6 top-8 h-[46%] overflow-hidden rounded-[1.75rem] border border-border bg-background/70 shadow-[var(--shadow)]"
       />
-      <div
-        className="absolute bottom-8 right-6 h-[42%] w-[58%] rounded-[1.6rem] border border-border bg-background/40"
-        aria-hidden="true"
+      <FramedImage
+        src={landingImages.heroSecondary.src}
+        alt={landingImages.heroSecondary.alt}
+        sizes={landingImages.heroSecondary.sizes}
+        objectPosition="center 28%"
+        className="absolute bottom-8 right-6 h-[42%] w-[58%] overflow-hidden rounded-[1.6rem] border border-border bg-background/40 shadow-[var(--shadow)]"
       />
       <div
         className="absolute bottom-[4.5rem] left-6 h-[26%] w-[28%] rounded-[1.2rem] border border-border bg-accent/85"
@@ -94,9 +164,27 @@ function TicketRail() {
     >
       <div className="poster-grid absolute inset-0 opacity-45" />
       <div className="absolute inset-x-4 top-4 h-3 bg-accent" />
-      <div className="absolute inset-x-4 top-11 h-[38%] rounded-[1.25rem] border border-border bg-background/80" />
-      <div className="absolute bottom-5 left-4 right-[28%] h-[26%] rounded-[1.1rem] border border-border bg-background/55" />
-      <div className="absolute bottom-5 right-4 top-[38%] w-[22%] rounded-[1.1rem] border border-border bg-background/35" />
+      <FramedImage
+        src={landingImages.problemTop.src}
+        alt={landingImages.problemTop.alt}
+        sizes={landingImages.problemTop.sizes}
+        objectPosition="center 40%"
+        className="absolute inset-x-4 top-11 h-[38%] overflow-hidden rounded-[1.25rem] border border-border bg-background/80"
+      />
+      <FramedImage
+        src={landingImages.problemBottom.src}
+        alt={landingImages.problemBottom.alt}
+        sizes={landingImages.problemBottom.sizes}
+        objectPosition="center 35%"
+        className="absolute bottom-5 left-4 right-[28%] h-[26%] overflow-hidden rounded-[1.1rem] border border-border bg-background/55"
+      />
+      <FramedImage
+        src={landingImages.problemSide.src}
+        alt={landingImages.problemSide.alt}
+        sizes={landingImages.problemSide.sizes}
+        objectPosition="center"
+        className="absolute bottom-5 right-4 top-[38%] w-[22%] overflow-hidden rounded-[1.1rem] border border-border bg-background/35"
+      />
     </div>
   );
 }
