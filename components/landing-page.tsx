@@ -10,7 +10,7 @@ import { landingPageContent } from "@/lib/landing-page-content";
 const landingImages = {
   heroPrimary: {
     src: "/images/Busy Registration Desk With Line.png",
-    alt: "A busy event registration desk in Addis Ababa with attendees waiting in line.",
+    alt: "A busy event registration desk with attendees waiting in line.",
     sizes: "(min-width: 1024px) 34vw, 90vw",
   },
   heroSecondary: {
@@ -25,7 +25,7 @@ const landingImages = {
   },
   problemBottom: {
     src: "/images/Workshop Room Filling Up.png",
-    alt: "A workshop room in Addis Ababa with attendees seated while more people arrive.",
+    alt: "A workshop room with attendees seated while more people arrive.",
     sizes: "(min-width: 1024px) 16vw, 62vw",
   },
   problemSide: {

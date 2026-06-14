@@ -9,19 +9,19 @@ export const landingPageContent = {
     headline:
       "Managing 200 attendees with a spreadsheet and a clipboard is not a system.",
     subheadline:
-      "We're building EVENS for training companies, conference organizers, NGOs, and corporate teams in Addis Ababa. It handles QR check-in, live attendance data, and reports that do not leave you in Excel for four hours after the event.",
+      "We're building EVENS for training companies, conference organizers, NGOs, and corporate teams. It handles QR check-in, live attendance data, and reports that do not leave you in Excel for four hours after the event.",
     primaryCta: "→ Share Your Experience",
     secondaryLine: "Takes 3 minutes. Helps us build the right thing.",
   },
   problem: {
     label: "The Current Reality",
     headline:
-      "Event organizers in Addis are running professional events on tools that were never built for the job.",
+      "Event organizers are running professional events on tools that were never built for the job.",
     paragraphs: [
       "You start with a Google Form. Attendees fill it out. On the morning of the event, you export the responses to Excel, clean the sheet, sort the names, print it, or send it to your volunteers on WhatsApp and hope they all open the same version.",
       "At the door, someone scrolls through the spreadsheet name by name while a line builds behind them. Walk-ins show up and you add them to a notebook. Two volunteers work from two different lists. Someone says they registered, but their name is missing. The session starts late.",
       "After the event, you reconcile the printed list, the walk-in notebook, and the late registrations that came in after you exported the file. You figure out who registered, who showed up, and who slipped through the gaps. Then you build the attendance report by hand. If you issue certificates, you spend the next morning running a mail merge.",
-      "Organizers across Addis still run events this way. It wastes staff time and gives attendees a bad first impression.",
+      "Organizers still run events this way. It wastes staff time and gives attendees a bad first impression.",
     ],
   },
   painPoints: {
@@ -53,7 +53,7 @@ export const landingPageContent = {
   solution: {
     label: "The Solution",
     headline:
-      "A registration and check-in tool that works the way events in Addis actually work.",
+      "A registration and check-in tool that works the way events actually work.",
     body: "We're building EVENS around local constraints. Organizers here use phone numbers as the main identifier, send tickets over SMS and WhatsApp, lose venue WiFi at the worst time, collect payment through Telebirr and CBE Birr, and need Amharic support across the product.",
     features: [
       {
@@ -80,7 +80,7 @@ export const landingPageContent = {
   },
   audiences: {
     label: "Built For",
-    headline: "If you organize events in Addis Ababa, this is for you.",
+    headline: "If you organize events, this is for you.",
     items: [
       {
         title: "Training Companies",
@@ -105,13 +105,13 @@ export const landingPageContent = {
     ],
   },
   ctaSection: {
-    headline: "Help us build the event tool Addis needs.",
+    headline: "Help us build the event tool organizers need.",
     body: "If you run training sessions, conferences, workshops, or community programs and you are tired of tracking attendance in spreadsheets, we want to hear how you handle it now. EVENS is in development, and we're talking to organizers first so we build the parts that matter.",
     button: "→ Share Your Experience",
     reassurance: "No sales pitch. No spam. Takes 3 minutes.",
   },
   footer: {
-    tagline: "EVENS. Event registration and check-in built for Addis Ababa.",
+    tagline: "EVENS. Event registration and check-in built for organizers.",
     status: "Currently in development. Launching in Ethiopia.",
     formLink: "Participate in our research →",
   },
